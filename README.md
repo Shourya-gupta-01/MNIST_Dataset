@@ -1,5 +1,3 @@
-# Classification Model Project
-
 This README.md file serves as a comprehensive guide for a machine learning project focused on classification, particularly the lessons learned from building a model to recognize handwritten digits using the MNIST dataset. It delves into the nuances of evaluation metrics like accuracy, precision, recall, and the confusion matrix, highlighting their importance beyond simple accuracy scores. The file also provides detailed instructions for setting up the project in a local environment, including cloning the repository, creating and activating a virtual environment, and installing dependencies.
 
 ---
